@@ -190,7 +190,7 @@ const organizationSchema = {
       'https://sunnatbekyusupov.uz',
       'https://www.linkedin.com/in/sunnatbekyusupov/',
       'https://github.com/SunnatbekYusupovTech',
-      'https://www.instagram.com/sunnatbekyusupov.tech',
+      'https://www.instagram.com/sunnatbekdev/',
       'https://www.facebook.com/sunnatbek.yusupov.7',
       'https://t.me/SUNNATBEE',
     ],

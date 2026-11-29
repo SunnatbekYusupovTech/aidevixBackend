@@ -49,7 +49,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     asset: '/team/sunnatbee.jpg',
     website: 'https://sunnatbekyusupov.uz',
     telegram: 'https://t.me/SUNNATBEE',
-    instagram: 'https://www.instagram.com/sunnatbekyusupov.tech',
+    instagram: 'https://www.instagram.com/sunnatbekdev/',
     linkedin: 'https://www.linkedin.com/in/sunnatbekyusupov/',
     github: 'https://github.com/SunnatbekYusupovTech',
     facebook: 'https://www.facebook.com/sunnatbek.yusupov.7',
